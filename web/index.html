@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>노바링크 암묵지 추출 하네스</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <p class="eyebrow">노바링크 · 갱신 견적 심사</p>
+        <h1>암묵지 추출 하네스</h1>
+      </div>
+      <div class="actions">
+        <button id="startLive">실시간 시작</button>
+        <button id="runSim" class="primary">시뮬레이션 실행</button>
+        <button id="approve">확인 단위 게시</button>
+      </div>
+    </header>
+
+    <section class="status" id="status"></section>
+
+    <main>
+      <section>
+        <h2>추출 후보</h2>
+        <div id="candidates"></div>
+      </section>
+      <section>
+        <h2>현재 인터뷰</h2>
+        <div id="interview"></div>
+      </section>
+      <section>
+        <h2>지식 단위</h2>
+        <div id="units"></div>
+      </section>
+      <section>
+        <h2>충돌과 평가</h2>
+        <div id="review"></div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

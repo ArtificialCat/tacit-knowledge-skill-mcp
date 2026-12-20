@@ -1,0 +1,17 @@
+[project]
+name = "tacit-knowledge-interview-agent"
+version = "0.2.0"
+description = "Domain-pack harness that extracts tacit business knowledge with Bedrock and AgentCore"
+requires-python = ">=3.10"
+dependencies = [
+  "boto3>=1.35.0",
+  "bedrock-agentcore>=0.1.0",
+  "mcp[cli]>=2.3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

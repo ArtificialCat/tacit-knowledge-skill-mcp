@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C-101",
+    "customerId": "orbit",
+    "segment": "strategic",
+    "outcome": "compensated",
+    "statedReason": "SLA 미달",
+    "memo": "장애 시간은 한도 안이었으나 같은 고객의 세 번째 반복 장애라 관계 회복 차원에서 보상.",
+    "repeatIncidents": 3
+  },
+  {
+    "id": "C-102",
+    "customerId": "naru",
+    "segment": "standard",
+    "outcome": "rejected",
+    "statedReason": "SLA 미달 주장",
+    "memo": "측정 결과 SLA 안. 고객 설정 오류.",
+    "repeatIncidents": 1
+  },
+  {
+    "id": "C-103",
+    "customerId": "orbit",
+    "segment": "strategic",
+    "outcome": "compensated",
+    "statedReason": "SLA 미달",
+    "memo": "반복 장애. 계약 한도보다 작은 크레딧으로 종료.",
+    "repeatIncidents": 4
+  },
+  {
+    "id": "C-104",
+    "customerId": "mirae",
+    "segment": "standard",
+    "outcome": "rejected",
+    "statedReason": "서비스 불만",
+    "memo": "SLA 미달이 아니고 반복도 아님.",
+    "repeatIncidents": 0
+  }
+]

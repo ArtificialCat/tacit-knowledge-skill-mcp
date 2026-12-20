@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.venv/
+build/
+data/state.json
+data/state/
+.DS_Store
+
+# Local developer settings, caches and exports
+.env.*
+!.env.example
+.grok/config.toml
+.playwright-mcp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.bundle

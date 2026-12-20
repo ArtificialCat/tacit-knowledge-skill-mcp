@@ -1,0 +1,24 @@
+{
+  "decisionPoint": "renewal.final_review",
+  "actions": ["approved_discount", "approved_with_term_change", "rejected"],
+  "approvalActions": ["approved_discount"],
+  "inputFields": [
+    "segment", "strategic", "requestedDiscountPct", "competitorQuoteAttached",
+    "usageChangePct", "decisionMakerChangedWithin6m", "expansionPromised",
+    "expansionPromiseVerbalOnly", "consecutiveExceptions", "legalReviewStarted", "daysToRenewal"
+  ],
+  "variationFields": ["competitorQuoteAttached", "decisionMakerChangedWithin6m", "legalReviewStarted",
+                      "requestedDiscountPct", "consecutiveExceptions", "daysToRenewal"],
+  "variationValues": {
+    "legalReviewStarted": [true, false], "decisionMakerChangedWithin6m": [true, false],
+    "requestedDiscountPct": [14, 15, 16]
+  },
+  "coverageSlices": {
+    "strategic": {"strategic": true}, "competitorQuote": {"competitorQuoteAttached": true},
+    "legalPending": {"legalReviewStarted": false},
+    "verbalExpansionAfterChange": {"expansionPromiseVerbalOnly": true, "decisionMakerChangedWithin6m": true},
+    "atApprovalBoundary": {"requestedDiscountPct": 15}
+  },
+  "timeField": "year",
+  "cutoff": 2026
+}

@@ -1,0 +1,8 @@
+{
+  "decisionPoint": "claim.final_review",
+  "actions": ["compensated", "rejected"],
+  "approvalActions": ["compensated"],
+  "inputFields": ["segment", "repeatIncidents"],
+  "coverageSlices": {"strategic": {"segment": "strategic"}, "standard": {"segment": "standard"}},
+  "variationFields": ["segment", "repeatIncidents"]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "renewal_quotes",
+  "title": "엔터프라이즈 갱신 견적 심사",
+  "explicit_rules": [
+    "요청 할인율이 15%를 넘으면 본부장 승인이 필요하다.",
+    "전략 고객의 예외 조건은 별도 협의한다.",
+    "실주 사유는 CRM에 한 줄로 남긴다."
+  ],
+  "experts": [
+    {"name": "한지영", "role": "primary"},
+    {"name": "오세훈", "role": "cross_check"}
+  ],
+  "evidence_path": "data/scenario/quotes.json",
+  "hidden_rules_path": "data/scenario/hidden-rules.json",
+  "id_field": "id",
+  "outcome_field": "outcome",
+  "entity_field": "customerId",
+  "memo_field": "memo",
+  "reason_field": "lossReason"
+}

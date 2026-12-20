@@ -1,0 +1,19 @@
+{
+  "id": "claim_review",
+  "title": "고객 클레임 보상 심사",
+  "explicit_rules": [
+    "SLA 미달이 확인되면 계약서의 보상 한도 안에서 처리한다.",
+    "보상 여부는 티켓에 승인 또는 반려로 남긴다."
+  ],
+  "experts": [
+    {"name": "배수진", "role": "primary"},
+    {"name": "김도현", "role": "cross_check"}
+  ],
+  "evidence_path": "domains/claim_review/evidence.json",
+  "hidden_rules_path": "domains/claim_review/hidden-rules.json",
+  "id_field": "id",
+  "outcome_field": "outcome",
+  "entity_field": "customerId",
+  "memo_field": "memo",
+  "reason_field": "statedReason"
+}
