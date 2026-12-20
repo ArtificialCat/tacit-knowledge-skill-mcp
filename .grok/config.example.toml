@@ -1,0 +1,9 @@
+# Start the host from the repository root after running uv sync.
+[mcp_servers.tacit-skill-creator]
+command = "uv"
+args = ["run", "python", "-m", "tacit_harness.mcp_server"]
+enabled = true
+
+[mcp_servers.tacit-skill-creator.env]
+PYTHONPATH = "src"
+HARNESS_JUDGE = "host"
